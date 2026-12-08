@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "583987795649",
+    "project_id": "kissable-host-app",
+    "storage_bucket": "kissable-host-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:583987795649:android:fb83444cef2ae158bd2640",
+        "android_client_info": {
+          "package_name": "com.example.kissable"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAJ3J3kqIw4qh7dPf47dLK11Udnf2sRKGQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:583987795649:android:2eccd7a9f58bc9b5bd2640",
+        "android_client_info": {
+          "package_name": "com.kissablehost.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAJ3J3kqIw4qh7dPf47dLK11Udnf2sRKGQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
